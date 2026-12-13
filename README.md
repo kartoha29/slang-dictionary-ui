@@ -68,5 +68,3 @@ py -m http.server 8080 --bind 127.0.0.1 --directory dist
    Вставь адрес сайта в поле Website раздела About на главной странице репозитория.
 5. Создай ветку от main, внеси небольшое изменение и открой Pull Request.
    В Actions появятся две проверки: tests и syntax. На защите покажи оба результата.
-
-[Настройка GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
