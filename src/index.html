@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Словарь американского сленга</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Словарь американского сленга</h1>
+      <form id="connection">
+        <label for="address">Адрес сервера</label>
+        <div class="row"><input id="address" required placeholder="localhost:8000" spellcheck="false"><button>Подключиться</button></div>
+        <p id="connection-status" role="status">Запусти сервер словаря и введи его адрес.</p>
+      </form>
+    </header>
+    <div class="layout">
+      <section>
+        <h2>Записи</h2>
+        <form id="search" class="row">
+          <input name="term" aria-label="Слово или сокращение" placeholder="Например, ngl" required>
+          <button>Найти</button>
+          <button id="show-all" type="button" class="secondary">Все</button>
+        </form>
+        <p id="results-status" role="status"></p>
+        <ul id="results"></ul>
+      </section>
+      <section>
+        <h2>Добавить запись</h2>
+        <form id="add">
+          <label>Слово или сокращение<input name="term" required></label>
+          <label>Расшифровка<input name="meaning" required></label>
+          <label>Перевод<input name="translation" required></label>
+          <label>Пример употребления<textarea name="example" required></textarea></label>
+          <button>Добавить</button>
+          <p id="add-status" role="status"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

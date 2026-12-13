@@ -1,0 +1,14 @@
+{
+  "name": "slang-dictionary-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "check": "node --check src/api.js && node --check src/app.js && node --check scripts/build.mjs && node --check test/api.test.js"
+  }
+}
